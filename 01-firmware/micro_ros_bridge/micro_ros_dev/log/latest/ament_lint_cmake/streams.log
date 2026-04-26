@@ -1,0 +1,51 @@
+[0.923s] Invoking command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/src/ament_lint/ament_lint_cmake': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint/lib/python3.11/site-packages /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_lint_cmake build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/install.log --single-version-externally-managed install_data
+[1.109s] /home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.110s]   warnings.warn(msg)
+[1.391s] /home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+[1.391s] !!
+[1.391s] 
+[1.391s]         ********************************************************************************
+[1.391s]         Please consider removing the following classifiers in favor of a SPDX license expression:
+[1.391s] 
+[1.391s]         License :: OSI Approved :: Apache Software License
+[1.391s] 
+[1.392s]         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+[1.392s]         ********************************************************************************
+[1.392s] 
+[1.392s] !!
+[1.392s]   self._finalize_license_expression()
+[1.393s] running egg_info
+[1.393s] creating ../../../build/ament_lint_cmake/ament_lint_cmake.egg-info
+[1.394s] writing ../../../build/ament_lint_cmake/ament_lint_cmake.egg-info/PKG-INFO
+[1.394s] writing dependency_links to ../../../build/ament_lint_cmake/ament_lint_cmake.egg-info/dependency_links.txt
+[1.394s] writing entry points to ../../../build/ament_lint_cmake/ament_lint_cmake.egg-info/entry_points.txt
+[1.394s] writing requirements to ../../../build/ament_lint_cmake/ament_lint_cmake.egg-info/requires.txt
+[1.394s] writing top-level names to ../../../build/ament_lint_cmake/ament_lint_cmake.egg-info/top_level.txt
+[1.394s] writing manifest file '../../../build/ament_lint_cmake/ament_lint_cmake.egg-info/SOURCES.txt'
+[1.394s] reading manifest file '../../../build/ament_lint_cmake/ament_lint_cmake.egg-info/SOURCES.txt'
+[1.394s] writing manifest file '../../../build/ament_lint_cmake/ament_lint_cmake.egg-info/SOURCES.txt'
+[1.394s] running build
+[1.394s] running build_py
+[1.394s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/build/lib/ament_lint_cmake
+[1.394s] copying ament_lint_cmake/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/build/lib/ament_lint_cmake
+[1.395s] copying ament_lint_cmake/main.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/build/lib/ament_lint_cmake
+[1.395s] copying ament_lint_cmake/cmakelint.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/build/lib/ament_lint_cmake
+[1.395s] running install
+[1.395s] running install_lib
+[1.395s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/lib/python3.11/site-packages/ament_lint_cmake
+[1.395s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/build/lib/ament_lint_cmake/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/lib/python3.11/site-packages/ament_lint_cmake
+[1.395s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/build/lib/ament_lint_cmake/main.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/lib/python3.11/site-packages/ament_lint_cmake
+[1.396s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/build/lib/ament_lint_cmake/cmakelint.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/lib/python3.11/site-packages/ament_lint_cmake
+[1.396s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/lib/python3.11/site-packages/ament_lint_cmake/__init__.py to __init__.cpython-311.pyc
+[1.396s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/lib/python3.11/site-packages/ament_lint_cmake/main.py to main.cpython-311.pyc
+[1.396s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/lib/python3.11/site-packages/ament_lint_cmake/cmakelint.py to cmakelint.cpython-311.pyc
+[1.396s] running install_data
+[1.396s] copying package.xml -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/share/ament_lint_cmake
+[1.396s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/share/ament_index/resource_index/packages
+[1.396s] copying resource/ament_lint_cmake -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/share/ament_index/resource_index/packages
+[1.397s] running install_egg_info
+[1.397s] Copying ../../../build/ament_lint_cmake/ament_lint_cmake.egg-info to /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/lib/python3.11/site-packages/ament_lint_cmake-0.19.3-py3.11.egg-info
+[1.397s] running install_scripts
+[1.397s] Installing ament_lint_cmake script to /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/bin
+[1.397s] writing list of installed files to '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/install.log'
+[1.450s] Invoked command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/src/ament_lint/ament_lint_cmake' returned '0': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint_cmake/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint/lib/python3.11/site-packages /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_lint_cmake build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_lint_cmake/install.log --single-version-externally-managed install_data

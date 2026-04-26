@@ -1,0 +1,48 @@
+[1.108s] Invoking command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/src/ament_lint/ament_clang_tidy': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_clang_tidy/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint/lib/python3.11/site-packages /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_clang_tidy build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_clang_tidy/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_clang_tidy/install.log --single-version-externally-managed install_data
+[1.319s] /home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.319s]   warnings.warn(msg)
+[1.336s] /home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+[1.336s] !!
+[1.336s] 
+[1.336s]         ********************************************************************************
+[1.336s]         Please consider removing the following classifiers in favor of a SPDX license expression:
+[1.336s] 
+[1.336s]         License :: OSI Approved :: Apache Software License
+[1.336s] 
+[1.336s]         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+[1.336s]         ********************************************************************************
+[1.336s] 
+[1.336s] !!
+[1.336s]   self._finalize_license_expression()
+[1.377s] running egg_info
+[1.385s] creating ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info
+[1.385s] writing ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/PKG-INFO
+[1.386s] writing dependency_links to ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/dependency_links.txt
+[1.386s] writing entry points to ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/entry_points.txt
+[1.386s] writing requirements to ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/requires.txt
+[1.387s] writing top-level names to ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/top_level.txt
+[1.387s] writing manifest file '../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/SOURCES.txt'
+[1.407s] reading manifest file '../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/SOURCES.txt'
+[1.409s] writing manifest file '../../../build/ament_clang_tidy/ament_clang_tidy.egg-info/SOURCES.txt'
+[1.409s] running build
+[1.409s] running build_py
+[1.409s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_clang_tidy/build/lib/ament_clang_tidy
+[1.409s] copying ament_clang_tidy/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_clang_tidy/build/lib/ament_clang_tidy
+[1.410s] copying ament_clang_tidy/main.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_clang_tidy/build/lib/ament_clang_tidy
+[1.410s] running install
+[1.419s] running install_lib
+[1.427s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/lib/python3.11/site-packages/ament_clang_tidy
+[1.427s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_clang_tidy/build/lib/ament_clang_tidy/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/lib/python3.11/site-packages/ament_clang_tidy
+[1.427s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_clang_tidy/build/lib/ament_clang_tidy/main.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/lib/python3.11/site-packages/ament_clang_tidy
+[1.432s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/lib/python3.11/site-packages/ament_clang_tidy/__init__.py to __init__.cpython-311.pyc
+[1.432s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/lib/python3.11/site-packages/ament_clang_tidy/main.py to main.cpython-311.pyc
+[1.432s] running install_data
+[1.432s] copying package.xml -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/share/ament_clang_tidy
+[1.432s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/share/ament_index/resource_index/packages
+[1.432s] copying resource/ament_clang_tidy -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/share/ament_index/resource_index/packages
+[1.433s] running install_egg_info
+[1.445s] Copying ../../../build/ament_clang_tidy/ament_clang_tidy.egg-info to /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/lib/python3.11/site-packages/ament_clang_tidy-0.19.3-py3.11.egg-info
+[1.446s] running install_scripts
+[1.503s] Installing ament_clang_tidy script to /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/bin
+[1.503s] writing list of installed files to '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_clang_tidy/install.log'
+[1.628s] Invoked command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/src/ament_lint/ament_clang_tidy' returned '0': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_clang_tidy/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_clang_tidy/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint/lib/python3.11/site-packages /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_clang_tidy build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_clang_tidy/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_clang_tidy/install.log --single-version-externally-managed install_data

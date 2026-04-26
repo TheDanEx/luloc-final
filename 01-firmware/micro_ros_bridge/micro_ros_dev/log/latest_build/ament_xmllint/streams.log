@@ -1,0 +1,51 @@
+[0.886s] Invoking command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/src/ament_lint/ament_xmllint': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint/lib/python3.11/site-packages /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_xmllint build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/install.log --single-version-externally-managed install_data
+[1.185s] /home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.185s]   warnings.warn(msg)
+[1.185s] /home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+[1.186s] !!
+[1.186s] 
+[1.186s]         ********************************************************************************
+[1.186s]         Please consider removing the following classifiers in favor of a SPDX license expression:
+[1.186s] 
+[1.186s]         License :: OSI Approved :: Apache Software License
+[1.186s] 
+[1.186s]         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+[1.186s]         ********************************************************************************
+[1.186s] 
+[1.186s] !!
+[1.186s]   self._finalize_license_expression()
+[1.186s] running egg_info
+[1.186s] creating ../../../build/ament_xmllint/ament_xmllint.egg-info
+[1.186s] writing ../../../build/ament_xmllint/ament_xmllint.egg-info/PKG-INFO
+[1.186s] writing dependency_links to ../../../build/ament_xmllint/ament_xmllint.egg-info/dependency_links.txt
+[1.186s] writing entry points to ../../../build/ament_xmllint/ament_xmllint.egg-info/entry_points.txt
+[1.186s] writing requirements to ../../../build/ament_xmllint/ament_xmllint.egg-info/requires.txt
+[1.187s] writing top-level names to ../../../build/ament_xmllint/ament_xmllint.egg-info/top_level.txt
+[1.187s] writing manifest file '../../../build/ament_xmllint/ament_xmllint.egg-info/SOURCES.txt'
+[1.187s] reading manifest file '../../../build/ament_xmllint/ament_xmllint.egg-info/SOURCES.txt'
+[1.187s] writing manifest file '../../../build/ament_xmllint/ament_xmllint.egg-info/SOURCES.txt'
+[1.187s] running build
+[1.187s] running build_py
+[1.187s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/build/lib/ament_xmllint
+[1.187s] copying ament_xmllint/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/build/lib/ament_xmllint
+[1.187s] copying ament_xmllint/main.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/build/lib/ament_xmllint
+[1.187s] copying ament_xmllint/pytest_marker.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/build/lib/ament_xmllint
+[1.187s] running install
+[1.187s] running install_lib
+[1.187s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages/ament_xmllint
+[1.187s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/build/lib/ament_xmllint/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages/ament_xmllint
+[1.187s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/build/lib/ament_xmllint/main.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages/ament_xmllint
+[1.187s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/build/lib/ament_xmllint/pytest_marker.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages/ament_xmllint
+[1.187s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages/ament_xmllint/__init__.py to __init__.cpython-311.pyc
+[1.187s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages/ament_xmllint/main.py to main.cpython-311.pyc
+[1.187s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages/ament_xmllint/pytest_marker.py to pytest_marker.cpython-311.pyc
+[1.190s] running install_data
+[1.190s] copying package.xml -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/share/ament_xmllint
+[1.190s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/share/ament_index/resource_index/packages
+[1.190s] copying resource/ament_xmllint -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/share/ament_index/resource_index/packages
+[1.190s] running install_egg_info
+[1.198s] Copying ../../../build/ament_xmllint/ament_xmllint.egg-info to /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages/ament_xmllint-0.19.3-py3.11.egg-info
+[1.198s] running install_scripts
+[1.265s] Installing ament_xmllint script to /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/bin
+[1.265s] writing list of installed files to '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/install.log'
+[1.374s] Invoked command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/src/ament_lint/ament_xmllint' returned '0': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint/lib/python3.11/site-packages /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_xmllint build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_xmllint/install.log --single-version-externally-managed install_data

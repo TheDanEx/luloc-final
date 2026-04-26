@@ -1,0 +1,38 @@
+[1.065s] Invoking command in '/home/pi5/micro_ros_espidf_component/micro_ros_src/src/ros2_tracing/tracetools_test': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_src/install:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_src/install:${CMAKE_PREFIX_PATH} PATH=/home/pi5/micro_ros_espidf_component/micro_ros_src/install/bin:${PATH} PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages:${PYTHONPATH} /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/tracetools_test build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/install.log --single-version-externally-managed install_data
+[1.392s] running egg_info
+[1.400s] creating ../../../build/tracetools_test/tracetools_test.egg-info
+[1.400s] writing ../../../build/tracetools_test/tracetools_test.egg-info/PKG-INFO
+[1.401s] writing dependency_links to ../../../build/tracetools_test/tracetools_test.egg-info/dependency_links.txt
+[1.402s] writing requirements to ../../../build/tracetools_test/tracetools_test.egg-info/requires.txt
+[1.402s] writing top-level names to ../../../build/tracetools_test/tracetools_test.egg-info/top_level.txt
+[1.402s] writing manifest file '../../../build/tracetools_test/tracetools_test.egg-info/SOURCES.txt'
+[1.419s] reading manifest file '../../../build/tracetools_test/tracetools_test.egg-info/SOURCES.txt'
+[1.421s] writing manifest file '../../../build/tracetools_test/tracetools_test.egg-info/SOURCES.txt'
+[1.421s] running build
+[1.421s] running build_py
+[1.423s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build/lib/tracetools_test
+[1.423s] copying tracetools_test/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build/lib/tracetools_test
+[1.423s] copying tracetools_test/mark_process.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build/lib/tracetools_test
+[1.423s] copying tracetools_test/utils.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build/lib/tracetools_test
+[1.423s] copying tracetools_test/case.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build/lib/tracetools_test
+[1.423s] copying tracetools_test/py.typed -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build/lib/tracetools_test
+[1.423s] running install
+[1.430s] running install_lib
+[1.438s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/tracetools_test
+[1.441s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build/lib/tracetools_test/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/tracetools_test
+[1.441s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build/lib/tracetools_test/mark_process.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/tracetools_test
+[1.441s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build/lib/tracetools_test/utils.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/tracetools_test
+[1.441s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build/lib/tracetools_test/case.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/tracetools_test
+[1.441s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build/lib/tracetools_test/py.typed -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/tracetools_test
+[1.441s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/tracetools_test/__init__.py to __init__.cpython-311.pyc
+[1.441s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/tracetools_test/mark_process.py to mark_process.cpython-311.pyc
+[1.442s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/tracetools_test/utils.py to utils.cpython-311.pyc
+[1.442s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/tracetools_test/case.py to case.cpython-311.pyc
+[1.446s] running install_data
+[1.447s] copying package.xml -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/tracetools_test
+[1.447s] copying resource/tracetools_test -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/packages
+[1.447s] running install_egg_info
+[1.457s] Copying ../../../build/tracetools_test/tracetools_test.egg-info to /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/tracetools_test-8.6.0-py3.11.egg-info
+[1.457s] running install_scripts
+[1.544s] writing list of installed files to '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/install.log'
+[1.647s] Invoked command in '/home/pi5/micro_ros_espidf_component/micro_ros_src/src/ros2_tracing/tracetools_test' returned '0': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_src/install:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_src/install:${CMAKE_PREFIX_PATH} PATH=/home/pi5/micro_ros_espidf_component/micro_ros_src/install/bin:${PATH} PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages:${PYTHONPATH} /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/tracetools_test build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_src/build/tracetools_test/install.log --single-version-externally-managed install_data

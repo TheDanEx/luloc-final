@@ -1,0 +1,86 @@
+[0.858s] Invoking command in '/home/pi5/micro_ros_espidf_component/micro_ros_src/src/rosidl/rosidl_cli': PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages:${PYTHONPATH} /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosidl_cli build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/install.log --single-version-externally-managed install_data
+[1.228s] running egg_info
+[1.251s] creating ../../../build/rosidl_cli/rosidl_cli.egg-info
+[1.252s] writing ../../../build/rosidl_cli/rosidl_cli.egg-info/PKG-INFO
+[1.252s] writing dependency_links to ../../../build/rosidl_cli/rosidl_cli.egg-info/dependency_links.txt
+[1.252s] writing entry points to ../../../build/rosidl_cli/rosidl_cli.egg-info/entry_points.txt
+[1.252s] writing requirements to ../../../build/rosidl_cli/rosidl_cli.egg-info/requires.txt
+[1.252s] writing top-level names to ../../../build/rosidl_cli/rosidl_cli.egg-info/top_level.txt
+[1.252s] writing manifest file '../../../build/rosidl_cli/rosidl_cli.egg-info/SOURCES.txt'
+[1.329s] reading manifest file '../../../build/rosidl_cli/rosidl_cli.egg-info/SOURCES.txt'
+[1.329s] writing manifest file '../../../build/rosidl_cli/rosidl_cli.egg-info/SOURCES.txt'
+[1.329s] running build
+[1.329s] running build_py
+[1.329s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli
+[1.329s] copying rosidl_cli/extensions.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli
+[1.329s] copying rosidl_cli/common.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli
+[1.335s] copying rosidl_cli/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli
+[1.335s] copying rosidl_cli/cli.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli
+[1.335s] copying rosidl_cli/entry_points.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli
+[1.335s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command
+[1.336s] copying rosidl_cli/command/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command
+[1.336s] copying rosidl_cli/command/helpers.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command
+[1.336s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/hash
+[1.336s] copying rosidl_cli/command/hash/extensions.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/hash
+[1.336s] copying rosidl_cli/command/hash/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/hash
+[1.336s] copying rosidl_cli/command/hash/api.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/hash
+[1.336s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/generate
+[1.336s] copying rosidl_cli/command/generate/extensions.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/generate
+[1.336s] copying rosidl_cli/command/generate/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/generate
+[1.336s] copying rosidl_cli/command/generate/api.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/generate
+[1.336s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/translate
+[1.336s] copying rosidl_cli/command/translate/extensions.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/translate
+[1.336s] copying rosidl_cli/command/translate/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/translate
+[1.336s] copying rosidl_cli/command/translate/api.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/translate
+[1.336s] running install
+[1.336s] running install_lib
+[1.336s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli
+[1.336s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/extensions.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/common.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/cli.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/entry_points.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli
+[1.337s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/helpers.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command
+[1.337s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/hash
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/hash/extensions.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/hash
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/hash/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/hash
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/hash/api.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/hash
+[1.337s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/generate
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/generate/extensions.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/generate
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/generate/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/generate
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/generate/api.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/generate
+[1.337s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/translate
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/translate/extensions.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/translate
+[1.337s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/translate/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/translate
+[1.338s] copying /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build/lib/rosidl_cli/command/translate/api.py -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/translate
+[1.339s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/extensions.py to extensions.cpython-311.pyc
+[1.339s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/common.py to common.cpython-311.pyc
+[1.339s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/__init__.py to __init__.cpython-311.pyc
+[1.339s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/cli.py to cli.cpython-311.pyc
+[1.339s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/entry_points.py to entry_points.cpython-311.pyc
+[1.339s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/__init__.py to __init__.cpython-311.pyc
+[1.339s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/helpers.py to helpers.cpython-311.pyc
+[1.339s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/hash/extensions.py to extensions.cpython-311.pyc
+[1.340s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/hash/__init__.py to __init__.cpython-311.pyc
+[1.340s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/hash/api.py to api.cpython-311.pyc
+[1.340s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/generate/extensions.py to extensions.cpython-311.pyc
+[1.340s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/generate/__init__.py to __init__.cpython-311.pyc
+[1.340s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/generate/api.py to api.cpython-311.pyc
+[1.340s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/translate/extensions.py to extensions.cpython-311.pyc
+[1.340s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/translate/__init__.py to __init__.cpython-311.pyc
+[1.340s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli/command/translate/api.py to api.cpython-311.pyc
+[1.340s] running install_data
+[1.340s] copying resource/rosidl_cli -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/packages
+[1.340s] copying package.xml -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_cli
+[1.340s] copying resource/package.dsv -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_cli
+[1.340s] creating /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_cli/environment
+[1.340s] copying completion/rosidl-argcomplete.bash -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_cli/environment
+[1.340s] copying completion/rosidl-argcomplete.zsh -> /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_cli/environment
+[1.340s] running install_egg_info
+[1.346s] Copying ../../../build/rosidl_cli/rosidl_cli.egg-info to /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_cli-4.9.6-py3.11.egg-info
+[1.348s] running install_scripts
+[1.417s] Installing rosidl script to /home/pi5/micro_ros_espidf_component/micro_ros_src/install/bin
+[1.418s] writing list of installed files to '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/install.log'
+[1.574s] Invoked command in '/home/pi5/micro_ros_espidf_component/micro_ros_src/src/rosidl/rosidl_cli' returned '0': PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages:${PYTHONPATH} /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/rosidl_cli build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_cli/install.log --single-version-externally-managed install_data

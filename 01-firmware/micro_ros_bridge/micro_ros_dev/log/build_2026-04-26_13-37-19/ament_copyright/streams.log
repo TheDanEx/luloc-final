@@ -1,0 +1,123 @@
+[0.879s] Invoking command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/src/ament_lint/ament_copyright': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint/lib/python3.11/site-packages /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_copyright build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/install.log --single-version-externally-managed install_data
+[1.353s] /home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.353s]   warnings.warn(msg)
+[1.353s] /home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+[1.353s] !!
+[1.353s] 
+[1.353s]         ********************************************************************************
+[1.353s]         Please consider removing the following classifiers in favor of a SPDX license expression:
+[1.354s] 
+[1.354s]         License :: OSI Approved :: Apache Software License
+[1.354s] 
+[1.354s]         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+[1.354s]         ********************************************************************************
+[1.354s] 
+[1.354s] !!
+[1.354s]   self._finalize_license_expression()
+[1.354s] running egg_info
+[1.354s] creating ../../../build/ament_copyright/ament_copyright.egg-info
+[1.355s] writing ../../../build/ament_copyright/ament_copyright.egg-info/PKG-INFO
+[1.355s] writing dependency_links to ../../../build/ament_copyright/ament_copyright.egg-info/dependency_links.txt
+[1.355s] writing entry points to ../../../build/ament_copyright/ament_copyright.egg-info/entry_points.txt
+[1.355s] writing requirements to ../../../build/ament_copyright/ament_copyright.egg-info/requires.txt
+[1.357s] writing top-level names to ../../../build/ament_copyright/ament_copyright.egg-info/top_level.txt
+[1.357s] writing manifest file '../../../build/ament_copyright/ament_copyright.egg-info/SOURCES.txt'
+[1.357s] reading manifest file '../../../build/ament_copyright/ament_copyright.egg-info/SOURCES.txt'
+[1.357s] writing manifest file '../../../build/ament_copyright/ament_copyright.egg-info/SOURCES.txt'
+[1.357s] running build
+[1.357s] running build_py
+[1.357s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright
+[1.357s] copying ament_copyright/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright
+[1.357s] copying ament_copyright/licenses.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright
+[1.357s] copying ament_copyright/main.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright
+[1.358s] copying ament_copyright/crawler.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright
+[1.358s] copying ament_copyright/parser.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright
+[1.358s] copying ament_copyright/copyright_names.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright
+[1.358s] copying ament_copyright/pytest_marker.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright
+[1.358s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.358s] copying ament_copyright/template/bsd2_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.358s] copying ament_copyright/template/gplv3_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.358s] copying ament_copyright/template/bsd2_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.358s] copying ament_copyright/template/bsd2_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.358s] copying ament_copyright/template/gplv3_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/apache2_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/gplv3_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/mit0_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/bsd_3clause_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/boost1_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/apache2_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/mit0_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/mit_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/bsd_3clause_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/bsd_2clause_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/mit_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/bsd_2clause_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/lgplv3_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/bsd_3clause_header_0.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.359s] copying ament_copyright/template/boost1_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.362s] copying ament_copyright/template/bsd_3clause_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.362s] copying ament_copyright/template/apache2_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.362s] copying ament_copyright/template/boost1_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.363s] copying ament_copyright/template/lgplv3_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.363s] copying ament_copyright/template/lgplv3_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.363s] copying ament_copyright/template/mit_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.363s] copying ament_copyright/template/mit_header_0.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.363s] copying ament_copyright/template/bsd_2clause_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.363s] copying ament_copyright/template/mit0_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template
+[1.363s] running install
+[1.363s] running install_lib
+[1.363s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright
+[1.363s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright
+[1.363s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/licenses.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright
+[1.363s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/main.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright
+[1.363s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/bsd2_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/gplv3_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/bsd2_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/bsd2_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/gplv3_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/apache2_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/gplv3_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/mit0_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/bsd_3clause_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/boost1_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/apache2_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/mit0_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/mit_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/bsd_3clause_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.364s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/bsd_2clause_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.365s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/mit_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.365s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/bsd_2clause_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.365s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/lgplv3_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.365s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/bsd_3clause_header_0.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.367s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/boost1_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.368s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/bsd_3clause_header.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.368s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/apache2_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.368s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/boost1_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.368s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/lgplv3_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.368s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/lgplv3_contributing.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.368s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/mit_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.368s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/mit_header_0.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.368s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/bsd_2clause_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.368s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/template/mit0_license.txt -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/template
+[1.368s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/crawler.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright
+[1.372s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/parser.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright
+[1.372s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/copyright_names.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright
+[1.372s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build/lib/ament_copyright/pytest_marker.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright
+[1.372s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/__init__.py to __init__.cpython-311.pyc
+[1.373s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/licenses.py to licenses.cpython-311.pyc
+[1.373s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/main.py to main.cpython-311.pyc
+[1.373s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/crawler.py to crawler.cpython-311.pyc
+[1.373s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/parser.py to parser.cpython-311.pyc
+[1.373s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/copyright_names.py to copyright_names.cpython-311.pyc
+[1.373s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright/pytest_marker.py to pytest_marker.cpython-311.pyc
+[1.373s] running install_data
+[1.374s] copying package.xml -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/share/ament_copyright
+[1.374s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/share/ament_index/resource_index/packages
+[1.374s] copying resource/ament_copyright -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/share/ament_index/resource_index/packages
+[1.374s] running install_egg_info
+[1.374s] Copying ../../../build/ament_copyright/ament_copyright.egg-info to /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages/ament_copyright-0.19.3-py3.11.egg-info
+[1.374s] running install_scripts
+[1.402s] Installing ament_copyright script to /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/bin
+[1.403s] writing list of installed files to '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/install.log'
+[1.502s] Invoked command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/src/ament_lint/ament_copyright' returned '0': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint/lib/python3.11/site-packages /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_copyright build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_copyright/install.log --single-version-externally-managed install_data

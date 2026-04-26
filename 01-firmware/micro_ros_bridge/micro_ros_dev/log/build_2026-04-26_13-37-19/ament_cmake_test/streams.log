@@ -1,0 +1,73 @@
+[0.258s] Invoking command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_package CMAKE_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_package/lib/python3.11/site-packages /usr/bin/cmake /home/pi5/micro_ros_espidf_component/micro_ros_dev/src/ament_cmake/ament_cmake_test -DBUILD_TESTING=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=gcc -DCMAKE_INSTALL_PREFIX=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test
+[0.683s] -- Found ament_cmake_core: 2.7.5 (/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core/share/ament_cmake_core/cmake)
+[0.909s] -- Found Python3: /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python3 (found version "3.11.2") found components: Interpreter 
+[1.283s] -- Found ament_cmake_python: 2.7.5 (/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python/share/ament_cmake_python/cmake)
+[1.521s] -- Configuring done
+[1.525s] -- Generating done
+[1.526s] CMake Warning:
+[1.526s]   Manually-specified variables were not used by the project:
+[1.526s] 
+[1.526s]     CMAKE_CXX_COMPILER
+[1.526s]     CMAKE_C_COMPILER
+[1.526s] 
+[1.526s] 
+[1.785s] -- Build files have been written to: /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test
+[1.789s] Invoked command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test' returned '0': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_package CMAKE_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_package/lib/python3.11/site-packages /usr/bin/cmake /home/pi5/micro_ros_espidf_component/micro_ros_dev/src/ament_cmake/ament_cmake_test -DBUILD_TESTING=OFF -DCMAKE_C_COMPILER=gcc -DCMAKE_CXX_COMPILER=gcc -DCMAKE_INSTALL_PREFIX=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test
+[1.792s] Invoking command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_package CMAKE_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_package/lib/python3.11/site-packages /usr/bin/cmake --build /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test
+[1.803s] gmake[1]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test'
+[1.832s] gmake[2]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test'
+[1.834s] gmake[3]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test'
+[1.848s] gmake[3]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test'
+[1.849s] gmake[3]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test'
+[1.864s] gmake[3]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test'
+[1.877s] Built target ament_cmake_python_copy_ament_cmake_test
+[1.880s] gmake[3]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test'
+[1.994s] gmake[3]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test'
+[1.995s] gmake[3]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test'
+[2.126s] running egg_info
+[2.133s] creating ament_cmake_test.egg-info
+[2.133s] writing ament_cmake_test.egg-info/PKG-INFO
+[2.134s] writing dependency_links to ament_cmake_test.egg-info/dependency_links.txt
+[2.138s] writing top-level names to ament_cmake_test.egg-info/top_level.txt
+[2.138s] writing manifest file 'ament_cmake_test.egg-info/SOURCES.txt'
+[2.166s] reading manifest file 'ament_cmake_test.egg-info/SOURCES.txt'
+[2.166s] writing manifest file 'ament_cmake_test.egg-info/SOURCES.txt'
+[2.258s] gmake[3]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test'
+[2.278s] Built target ament_cmake_python_build_ament_cmake_test_egg
+[2.278s] gmake[2]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test'
+[2.302s] gmake[1]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test'
+[2.303s] Invoked command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test' returned '0': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_package CMAKE_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_package/lib/python3.11/site-packages /usr/bin/cmake --build /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test
+[2.310s] Invoking command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_package CMAKE_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_package/lib/python3.11/site-packages /usr/bin/cmake --install /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test
+[2.322s] -- Install configuration: ""
+[2.323s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/environment/pythonpath.sh
+[2.323s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/environment/pythonpath.dsv
+[2.324s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/lib/python3.11/site-packages/ament_cmake_test-2.7.5-py3.11.egg-info
+[2.324s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/lib/python3.11/site-packages/ament_cmake_test-2.7.5-py3.11.egg-info/dependency_links.txt
+[2.324s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/lib/python3.11/site-packages/ament_cmake_test-2.7.5-py3.11.egg-info/PKG-INFO
+[2.325s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/lib/python3.11/site-packages/ament_cmake_test-2.7.5-py3.11.egg-info/top_level.txt
+[2.325s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/lib/python3.11/site-packages/ament_cmake_test-2.7.5-py3.11.egg-info/SOURCES.txt
+[2.325s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/lib/python3.11/site-packages/ament_cmake_test
+[2.326s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/lib/python3.11/site-packages/ament_cmake_test/__init__.py
+[2.488s] Listing '/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/lib/python3.11/site-packages/ament_cmake_test'...
+[2.488s] Compiling '/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/lib/python3.11/site-packages/ament_cmake_test/__init__.py'...
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_index/resource_index/package_run_dependencies/ament_cmake_test
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_index/resource_index/parent_prefix_path/ament_cmake_test
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/environment/ament_prefix_path.sh
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/environment/ament_prefix_path.dsv
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/environment/path.sh
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/environment/path.dsv
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/local_setup.bash
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/local_setup.sh
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/local_setup.zsh
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/local_setup.dsv
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/package.dsv
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_index/resource_index/packages/ament_cmake_test
+[2.488s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/cmake/ament_cmake_test-extras.cmake
+[2.489s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/cmake/ament_cmake_testConfig.cmake
+[2.489s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/cmake/ament_cmake_testConfig-version.cmake
+[2.489s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/package.xml
+[2.489s] -- Up-to-date: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/cmake
+[2.489s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/cmake/run_test.py
+[2.489s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/cmake/ament_add_test.cmake
+[2.489s] -- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_test/share/ament_cmake_test/cmake/ament_add_test_label.cmake
+[2.494s] Invoked command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test' returned '0': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_package CMAKE_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_python:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_package/lib/python3.11/site-packages /usr/bin/cmake --install /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_test

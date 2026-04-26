@@ -1,0 +1,97 @@
+Not searching for unused variables given on the command line.
+-- The C compiler identification is GNU 14.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/pi5/.espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Found ament_cmake: 2.7.5 (/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake/share/ament_cmake/cmake)
+-- Found Python3: /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python3 (found version "3.11.2") found components: Interpreter 
+-- Found ament_cmake_ros_core: 0.14.7 (/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_ros_core/share/ament_cmake_ros_core/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c
+gmake[1]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+gmake[2]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+gmake[3]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+gmake[3]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+gmake[3]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+gmake[3]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+gmake[3]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+gmake[3]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+gmake[3]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+gmake[3]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+Built target ament_cmake_python_copy_rosidl_generator_c
+Built target ament_cmake_python_copy_rosidl_generator_c_setup
+gmake[3]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+gmake[3]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+gmake[3]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+running egg_info
+creating rosidl_generator_c.egg-info
+writing rosidl_generator_c.egg-info/PKG-INFO
+writing dependency_links to rosidl_generator_c.egg-info/dependency_links.txt
+writing entry points to rosidl_generator_c.egg-info/entry_points.txt
+writing top-level names to rosidl_generator_c.egg-info/top_level.txt
+writing manifest file 'rosidl_generator_c.egg-info/SOURCES.txt'
+reading manifest file 'rosidl_generator_c.egg-info/SOURCES.txt'
+writing manifest file 'rosidl_generator_c.egg-info/SOURCES.txt'
+gmake[3]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+Built target ament_cmake_python_build_rosidl_generator_c_egg
+gmake[2]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+gmake[1]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_src/build/rosidl_generator_c'
+-- Install configuration: "Release"
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/rosidl_generator_packages/rosidl_generator_c
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/environment/pythonpath.sh
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/environment/pythonpath.dsv
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_generator_c-4.9.6-py3.11.egg-info
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_generator_c-4.9.6-py3.11.egg-info/entry_points.txt
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_generator_c-4.9.6-py3.11.egg-info/dependency_links.txt
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_generator_c-4.9.6-py3.11.egg-info/PKG-INFO
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_generator_c-4.9.6-py3.11.egg-info/top_level.txt
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_generator_c-4.9.6-py3.11.egg-info/SOURCES.txt
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_generator_c
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_generator_c/__init__.py
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_generator_c/cli.py
+Listing '/home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_generator_c'...
+Compiling '/home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_generator_c/__init__.py'...
+Compiling '/home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/python3.11/site-packages/rosidl_generator_c/cli.py'...
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/package_run_dependencies/rosidl_generator_c
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/parent_prefix_path/rosidl_generator_c
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/environment/ament_prefix_path.sh
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/environment/ament_prefix_path.dsv
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/environment/path.sh
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/environment/path.dsv
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/local_setup.bash
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/local_setup.sh
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/local_setup.zsh
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/local_setup.dsv
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/package.dsv
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/ament_index/resource_index/packages/rosidl_generator_c
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/rosidl_generator_c-extras.cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/rosidl_generator_cConfig.cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/rosidl_generator_cConfig-version.cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/package.xml
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/lib/rosidl_generator_c/rosidl_generator_c
+-- Up-to-date: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/register_c.cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/cmake/rosidl_generator_c_generate_interfaces.cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/idl__functions.c.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/idl__type_support.h.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/action__type_support.c.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/idl__description.c.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/srv__type_support.h.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/empty__description.c.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/msg__functions.c.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/msg__struct.h.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/srv__type_support.c.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/idl.h.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/msg__functions.h.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/full__description.c.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/msg__type_support.h.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/idl__struct.h.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/idl__type_support.c.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/action__type_support.h.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/idl__functions.h.em
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_src/install/share/rosidl_generator_c/resource/rosidl_generator_c__visibility_control.h.in

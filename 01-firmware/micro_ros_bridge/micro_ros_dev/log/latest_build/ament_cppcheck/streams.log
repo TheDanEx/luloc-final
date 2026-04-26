@@ -1,0 +1,48 @@
+[1.190s] Invoking command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/src/ament_lint/ament_cppcheck': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pycodestyle:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pycodestyle/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cppcheck/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cppcheck/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pycodestyle/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint/lib/python3.11/site-packages /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_cppcheck build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cppcheck/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cppcheck/install.log --single-version-externally-managed install_data
+[1.434s] /home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.434s]   warnings.warn(msg)
+[1.450s] /home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+[1.450s] !!
+[1.450s] 
+[1.450s]         ********************************************************************************
+[1.450s]         Please consider removing the following classifiers in favor of a SPDX license expression:
+[1.450s] 
+[1.450s]         License :: OSI Approved :: Apache Software License
+[1.450s] 
+[1.450s]         See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+[1.450s]         ********************************************************************************
+[1.450s] 
+[1.450s] !!
+[1.450s]   self._finalize_license_expression()
+[1.497s] running egg_info
+[1.506s] creating ../../../build/ament_cppcheck/ament_cppcheck.egg-info
+[1.506s] writing ../../../build/ament_cppcheck/ament_cppcheck.egg-info/PKG-INFO
+[1.507s] writing dependency_links to ../../../build/ament_cppcheck/ament_cppcheck.egg-info/dependency_links.txt
+[1.507s] writing entry points to ../../../build/ament_cppcheck/ament_cppcheck.egg-info/entry_points.txt
+[1.507s] writing requirements to ../../../build/ament_cppcheck/ament_cppcheck.egg-info/requires.txt
+[1.507s] writing top-level names to ../../../build/ament_cppcheck/ament_cppcheck.egg-info/top_level.txt
+[1.507s] writing manifest file '../../../build/ament_cppcheck/ament_cppcheck.egg-info/SOURCES.txt'
+[1.525s] reading manifest file '../../../build/ament_cppcheck/ament_cppcheck.egg-info/SOURCES.txt'
+[1.527s] writing manifest file '../../../build/ament_cppcheck/ament_cppcheck.egg-info/SOURCES.txt'
+[1.527s] running build
+[1.527s] running build_py
+[1.528s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cppcheck/build/lib/ament_cppcheck
+[1.528s] copying ament_cppcheck/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cppcheck/build/lib/ament_cppcheck
+[1.528s] copying ament_cppcheck/main.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cppcheck/build/lib/ament_cppcheck
+[1.529s] running install
+[1.545s] running install_lib
+[1.572s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cppcheck/lib/python3.11/site-packages/ament_cppcheck
+[1.573s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cppcheck/build/lib/ament_cppcheck/__init__.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cppcheck/lib/python3.11/site-packages/ament_cppcheck
+[1.573s] copying /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cppcheck/build/lib/ament_cppcheck/main.py -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cppcheck/lib/python3.11/site-packages/ament_cppcheck
+[1.573s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cppcheck/lib/python3.11/site-packages/ament_cppcheck/__init__.py to __init__.cpython-311.pyc
+[1.573s] byte-compiling /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cppcheck/lib/python3.11/site-packages/ament_cppcheck/main.py to main.cpython-311.pyc
+[1.580s] running install_data
+[1.584s] copying package.xml -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cppcheck/share/ament_cppcheck
+[1.585s] creating /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cppcheck/share/ament_index/resource_index/packages
+[1.585s] copying resource/ament_cppcheck -> /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cppcheck/share/ament_index/resource_index/packages
+[1.585s] running install_egg_info
+[1.609s] Copying ../../../build/ament_cppcheck/ament_cppcheck.egg-info to /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cppcheck/lib/python3.11/site-packages/ament_cppcheck-0.19.3-py3.11.egg-info
+[1.611s] running install_scripts
+[1.718s] Installing ament_cppcheck script to /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cppcheck/bin
+[1.719s] writing list of installed files to '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cppcheck/install.log'
+[1.824s] Invoked command in '/home/pi5/micro_ros_espidf_component/micro_ros_dev/src/ament_lint/ament_cppcheck' returned '0': AMENT_PREFIX_PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pycodestyle:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint PATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pycodestyle/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/bin:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/bin:${PATH} PYTHONPATH=/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cppcheck/prefix_override:/home/pi5/.espressif/python_env/idf5.5_py3.11_env/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cppcheck/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pycodestyle/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_xmllint/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_copyright/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_pep257/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_flake8/lib/python3.11/site-packages:/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_lint/lib/python3.11/site-packages /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/ament_cppcheck build --build-base /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cppcheck/build install --record /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cppcheck/install.log --single-version-externally-managed install_data

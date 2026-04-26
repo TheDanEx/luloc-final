@@ -1,0 +1,36 @@
+-- Found ament_cmake_core: 2.7.5 (/home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_core/share/ament_cmake_core/cmake)
+-- Found Python3: /home/pi5/.espressif/python_env/idf5.5_py3.11_env/bin/python3 (found version "3.11.2") found components: Interpreter 
+-- Configuring done
+-- Generating done
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    CMAKE_CXX_COMPILER
+    CMAKE_C_COMPILER
+
+
+-- Build files have been written to: /home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_gmock
+gmake[1]: Entering directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_gmock'
+gmake[1]: Leaving directory '/home/pi5/micro_ros_espidf_component/micro_ros_dev/build/ament_cmake_gmock'
+-- Install configuration: ""
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_index/resource_index/package_run_dependencies/ament_cmake_gmock
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_index/resource_index/parent_prefix_path/ament_cmake_gmock
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/environment/ament_prefix_path.sh
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/environment/ament_prefix_path.dsv
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/environment/path.sh
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/environment/path.dsv
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/local_setup.bash
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/local_setup.sh
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/local_setup.zsh
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/local_setup.dsv
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/package.dsv
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_index/resource_index/packages/ament_cmake_gmock
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/cmake/ament_cmake_gmock-extras.cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/cmake/ament_cmake_gmockConfig.cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/cmake/ament_cmake_gmockConfig-version.cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/package.xml
+-- Up-to-date: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/cmake/ament_find_gmock.cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/cmake/ament_add_gmock_executable.cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/cmake/ament_add_gmock_test.cmake
+-- Installing: /home/pi5/micro_ros_espidf_component/micro_ros_dev/install/ament_cmake_gmock/share/ament_cmake_gmock/cmake/ament_add_gmock.cmake
