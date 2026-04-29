@@ -1,0 +1,14 @@
+apiVersion: 1
+
+datasources:
+  - name: InfluxDB
+    type: influxdb
+    access: proxy
+    url: http://influx-db:8086
+    jsonData:
+      version: Flux
+      organization: local_org
+      defaultBucket: local_system
+      tlsSkipVerify: true
+    secureJsonData:
+      token: supersecrettoken

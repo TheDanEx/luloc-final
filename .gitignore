@@ -1,0 +1,24 @@
+# Ignore all local VS Code configurations for any subproject in the repository
+**/.vscode/
+**/.idea/
+**/*.swp
+.DS_Store
+
+# ESP-IDF
+**/build/
+**/sdkconfig
+**/sdkconfig.old
+**/dependencies.lock
+**/managed_components/
+
+# micro-ROS intermediate files and libraries
+**/micro_ros_dev/
+**/micro_ros_src/
+**/libmicroros.a
+**/extra_packages/
+**/log/
+**/.colcon/
+
+# Python compiled files and cache
+**/__pycache__/
+**/*.pyc
